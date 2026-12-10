@@ -17,4 +17,4 @@ A simple password show/hide toggle built with HTML, CSS and JavaScript.
 
 - DOM selection and click events
 - Changing the input type with JavaScript
-- Using the `autocomplete` attribute
+
